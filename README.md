@@ -51,7 +51,7 @@ CODSOFT_TASK1_Chatbot/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/CODSOFT_TASK1_Chatbot.git
+git clone https://github.com/tanishqbhorpe/CODSOFT_TASK1_Chatbot.git
 ```
 
 ### 2. Navigate to the project directory
